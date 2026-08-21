@@ -1,0 +1,2 @@
+# AlanChineseWritingApp
+Alan's ChineseWritingApp
